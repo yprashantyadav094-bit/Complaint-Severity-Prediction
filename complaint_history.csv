@@ -1,0 +1,11 @@
+Date,Complaint,Severity
+2026-12-30 02:49:00,My street light is not working,LOW
+2026-12-30 02:57:31,Water supply is not available,LOW
+2026-12-30 14:03:38,There is a fire in my building,HIGH
+2026-12-30 14:14:31,There is a fire in my building,HIGH
+2026-12-30 14:28:33,There is a fire in my building,HIGH
+2026-12-30 14:31:59,Water supply is delayed,MEDIUM
+2026-12-30 15:19:10,There is a serious accident near my house,HIGH
+2026-12-30 15:25:50,Water supply is delayed,MEDIUM
+2026-12-30 15:27:42,I need general information,LOW
+2026-12-30 16:20:14,There is a fire in my building,HIGH
